@@ -115,6 +115,12 @@ See the [Windows acceptance tests](Windows-Acceptance-Tests.md) and [release che
 | Platform | Windows |
 | Status | Experimental beta |
 
+## Development transparency
+
+AsterDesk is a collaborative build between me and AI-neither fully AI-generated nor written entirely by hand. I write code alongside AI and lead the vision, requirements, design choices, and hands-on testing, while AI helps draft code, troubleshoot bugs, structure documentation, and explore solutions.
+
+Because this is a shared workflow, AI-generated code can still contain errors, and the software has not undergone an independent security audit. Ideally, if development continues, third-party testing and further security updates will be added in the future.
+
 ## Documentation
 
 - [Security policy](SECURITY.md)
