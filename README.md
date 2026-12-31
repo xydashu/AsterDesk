@@ -77,8 +77,8 @@ Standard isolation does not prevent all access to host data.
 
 Recommended privacy-focused browsers:
 
-- [Tor Browser](https://www.torproject.org/download/) — anonymity-focused browsing.
-- [Mullvad Browser](https://mullvad.net/en/browser) — fingerprint resistance, designed for use alongside a trusted VPN.
+- [Tor Browser](https://www.torproject.org/download/) - anonymity-focused browsing.
+- [Mullvad Browser](https://mullvad.net/en/browser) - fingerprint resistance, designed for use alongside a trusted VPN.
 
 Neither browser guarantees anonymity.
 
@@ -94,6 +94,7 @@ AsterDesk is not a virtual machine or an independent security boundary.
 - Tamper monitoring is experimental and may produce false positives.
 - Automatic destructive tamper responses are simulation-only.
 - Lost vault passwords or damaged vaults may cause permanent data loss.
+- Internet traffic is not hidden or routed privately; use a trusted VPN separately if you need network privacy.
 
 Read the full [security policy](SECURITY.md) before use.
 
@@ -111,13 +112,13 @@ See the [Windows acceptance tests](Windows-Acceptance-Tests.md) and [release che
 |---|---|
 | Version | 0.7.1 |
 | Codename | Zyren |
-| Signature colour | Amethyst — #9472DB |
+| Signature colour | Amethyst - #9472DB |
 | Platform | Windows |
 | Status | Experimental beta |
 
 ## Development transparency
 
-AsterDesk is a collaborative build between me and AI-neither fully AI-generated nor written entirely by hand. I write code alongside AI and lead the vision, requirements, design choices, and hands-on testing, while AI helps draft code, troubleshoot bugs, structure documentation, and explore solutions.
+AsterDesk is a collaborative build between me and AI, neither fully AI-generated nor written entirely by hand. I write code alongside AI and lead the vision, requirements, design choices, and hands-on testing, while AI helps draft code, troubleshoot bugs, structure documentation, and explore solutions.
 
 Because this is a shared workflow, AI-generated code can still contain errors, and the software has not undergone an independent security audit. Ideally, if development continues, third-party testing and further security updates will be added in the future.
 
