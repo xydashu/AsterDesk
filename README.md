@@ -27,6 +27,16 @@ AsterDesk combines encrypted virtual storage, optional application isolation and
 
 Unlike a traditional virtual machine, AsterDesk runs within your existing Windows installation, providing a familiar workspace without requiring a separate operating system.
 
+## The Zyren experience
+
+![Zyren desktop](assets/desktop.png)
+
+| Unlock screen | File explorer |
+| :---: | :---: |
+| ![Unlock](assets/unlock.png) | ![Explorer](assets/explorer.png) |
+
+![Zyren settings](assets/settings.png)
+
 ## Features
 
 - BitLocker XTS-AES-256 encrypted virtual storage.
