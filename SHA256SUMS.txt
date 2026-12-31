@@ -1,1 +1,1 @@
-05499bc4078ff9242cfe4b6da6837d7d59f31794dc044bfa1fac4b5be005f58d  AsterDesk-v0.7.1-Zyren-Windows.zip
+76cfce68c8b87a23cc3855f03e7dc82dc15aa1e0078827fb0e2a674cf72d449e  AsterDesk-v0.7.1-Zyren-Windows-Release.zip
