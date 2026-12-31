@@ -1,0 +1,45 @@
+name: Windows build and smoke tests
+on:
+  push:
+  pull_request:
+  workflow_dispatch:
+permissions:
+  contents: read
+jobs:
+  windows:
+    runs-on: windows-2022
+    steps:
+      - uses: actions/checkout@v4
+      - name: Compile WPF and parse storage helper
+        shell: cmd
+        run: Build.cmd
+      - name: Synthetic ZIP lifecycle smoke test (no vault)
+        shell: powershell
+        run: powershell.exe -NoProfile -ExecutionPolicy Bypass -File .\Test-Zyren.ps1
+      - name: Mocked vault lock routing (no vault)
+        shell: powershell
+        run: powershell.exe -NoProfile -ExecutionPolicy Bypass -File .\Test-LockRouting.ps1
+      - name: Upload test build
+        uses: actions/upload-artifact@v4
+        with:
+          name: AsterDesk-v0.7.1-Zyren-Windows
+          path: |
+            AsterDesk.exe
+            AsterDesk-built.version
+            Vault.ps1
+            Start-AsterDesk.cmd
+            Build.cmd
+            Verify-Source.ps1
+            Check-AsterDesk.cmd
+            src/
+            assets/
+            app.manifest
+            LICENSE
+            README.md
+            SECURITY.md
+            Test-Zyren.cmd
+            Test-Zyren.ps1
+            Test-LockRouting.ps1
+            Windows-Acceptance-Tests.md
+            CHANGELOG.md
+            docs/
