@@ -1,0 +1,9 @@
+AsterDesk.exe
+AsterDesk-built.version
+*.vhdx
+*.vhd
+*.box
+*.zip
+*.tmp
+*.user
+__pycache__/

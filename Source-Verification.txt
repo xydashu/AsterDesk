@@ -1,0 +1,123 @@
+PASS  Archives.cs lexical structure and balanced punctuation
+PASS  AsterBrand.cs lexical structure and balanced punctuation
+PASS  Audio.cs lexical structure and balanced punctuation
+PASS  AuroraApps.cs lexical structure and balanced punctuation
+PASS  AuroraGlass.cs lexical structure and balanced punctuation
+PASS  AxysApps.cs lexical structure and balanced punctuation
+PASS  AxysDesktop.cs lexical structure and balanced punctuation
+PASS  AxysOnboarding.cs lexical structure and balanced punctuation
+PASS  Core.cs lexical structure and balanced punctuation
+PASS  Explorer.cs lexical structure and balanced punctuation
+PASS  Explorer.cs embedded XAML well-formed XML
+PASS  Explorer.cs embedded XAML well-formed XML
+PASS  Explorer.cs embedded XAML well-formed XML
+PASS  Explorer.cs embedded XAML well-formed XML
+PASS  FileOperations.cs lexical structure and balanced punctuation
+PASS  Glass.cs lexical structure and balanced punctuation
+PASS  Shell.cs lexical structure and balanced punctuation
+PASS  Shell.cs embedded XAML well-formed XML
+PASS  Shell.cs embedded XAML well-formed XML
+PASS  Shell.cs embedded XAML well-formed XML
+PASS  Shell.cs embedded XAML well-formed XML
+PASS  Shortcuts.cs lexical structure and balanced punctuation
+PASS  ZyrenExperience.cs lexical structure and balanced punctuation
+PASS  Test-LockRouting.ps1 lexical structure and balanced punctuation
+PASS  Test-Zyren.ps1 lexical structure and balanced punctuation
+PASS  Vault.ps1 lexical structure and balanced punctuation
+PASS  Verify-Source.ps1 lexical structure and balanced punctuation
+PASS  asInvoker manifest well-formed XML
+PASS  v0.1 absent-drive regression removed
+PASS  preflight performs only checks
+PASS  full-volume verified before marker
+PASS  XTS-AES-256, protection and password checks remain
+PASS  native interactive encryption prompt, no plaintext password argument
+PASS  recovery never creates, initializes, formats or encrypts
+PASS  recovery verifies password and protection before registration
+PASS  append-only progress with concurrent readers
+PASS  recovery UI entry points
+PASS  completion requires terminal status AND exit code
+PASS  helper startup exception path present
+PASS  diagnostic phase and error available in UI
+PASS  lock waits for operations and requires detachment
+PASS  app isolation prerequisites retained
+PASS  native window membership guard
+PASS  file operations avoid host launch and preserve explicit export
+PASS  bounded previews stay in-app
+PASS  appearance changes persisted to vault
+PASS  audio session isolation retained
+PASS  Windows launcher performs actual PowerShell parse check
+PASS  immediate path hides before constructing busy UI or waiting
+PASS  failed hidden exit restores a warning window
+PASS  upper bar asks confirmation; corner and floating quick lock do not
+PASS  foreground-driven floating widget and corner removed on lock
+PASS  drag handler installed for both top bars and excludes controls
+PASS  live session recognizes only an empty lock signal, checks owner identity
+PASS  lock uses live helper before runas fallback and still checks terminal status
+PASS  no persistent privileged service or task
+PASS  glass icon dock and category file icons
+PASS  Sandboxie Start.exe uses raw validated box switches and control verbs
+PASS  all sandbox control commands target the dedicated box
+PASS  launch uses raw box switch and quotes only executable path
+PASS  free mode disables privacy preset; paid requires explicit mode selection
+PASS  free-mode launch still checks root, marker and reduced rights
+PASS  automatic recovery/deletion and direct-write checks retained
+PASS  configuration readback and new review confirmation mandatory
+PASS  user-facing free mode warning
+PASS  Explorer details/icon modes and multi-select
+PASS  vault-only clipboard and drag token; no host file drag payload
+PASS  transfer supports files and folders, rejects reparse and descendant moves, no overwrite
+PASS  overwrite deletion performs four logical passes before delete, flushes, validates hardlinks and path
+PASS  overwrite deletion explicit confirmation and no recursive user-folder deletion
+PASS  desktop shortcut command is parsed and target always passed to dedicated sandbox
+PASS  desktop shortcuts stored in encrypted preferences, editable and double-clickable
+PASS  Firefox launch uses dedicated encrypted profile
+PASS  preference revisions avoid replacing the legacy desktop.json and stay inside verified vault
+PASS  desktop icon drag coordinates are persisted and clamped
+PASS  shortcut mutations roll back on save errors
+PASS  EXE context shortcuts and sandbox drive path conversion
+PASS  ZIP extraction validated before writes with bounded bytes and exclusive files
+PASS  ZIP compression refuses reparse and destination inside selected folder
+PASS  both archive commands reachable via Explorer
+PASS  file association preferences route to sandbox only
+PASS  category defaults and per-extension overrides stay in preferences
+PASS  capture allowed by default, persisted and applied with checked affinity
+PASS  rounded panel clips and actual in-memory wallpaper sampling
+PASS  settings categorized and capture scope explicitly limited
+PASS  dedicated Firefox profile writes managed encrypted download defaults
+PASS  release build includes built-in ZIP assembly and version marker
+PASS  mandatory versioned disclaimer before first setup
+PASS  existing vault tutorial is non-destructive and individually skippable
+PASS  lock uses single forced or safe attempt, then verifies detachment
+PASS  failed locks do not pause for console input
+PASS  UI hide precedes releasing private resources and lock request
+PASS  sandbox process stop failures remain visible even after detached result
+PASS  optional session/suspend lock
+PASS  taskbar actions verify box membership and never reparent
+PASS  taskbar polling does not race lock operations
+PASS  tamper detection requires repeated confirmed mismatch; no destruction path
+PASS  app finder bounded to vault contents and explicit shortcut action
+PASS  Tor and Mullvad executables not automatically treated as ordinary Firefox
+PASS  native PE resource icon loading avoids vault files
+PASS  built-in editor writes a new private copy only
+PASS  Zyren normal lock selects force after verified shutdown, safe route remains non-forced
+PASS  forced lock not requested when app termination unverified; no advanced detour
+PASS  live helper is signaled once, no competing lock on timeout
+PASS  graceful close and stable empty process list before storage lock
+PASS  fullscreen uses taskbar marking and restores only verified native windows
+PASS  workspace fit is scoped to verified resizable unowned private windows
+PASS  Zyren theme preserves nonstock previous preferences
+PASS  staged reveal respects system reduced motion
+PASS  login asset exists and playback only on verified open or preview
+PASS  new mandatory disclaimer and non-destructive lock rehearsal
+PASS  release packages audio asset in CI
+PASS  fresh lock helper timeout retains in-flight helper and guards terminal detachment
+PASS  glass samples only wallpaper and isolated icon canvas
+PASS  permanent executable icon, embedded WPF icon and stable taskbar identity
+PASS  permanent brand displayed in startup and gate, release codename separate
+PASS  opaque custom window frame removes DWM glass inset and updates resize hit borders
+PASS  wallpaper clipped to fixed scene bounds and gate uses a contrast surface
+PASS  force risk in mandatory acknowledgement and privacy settings
+PASS  release candidate icon assets are present
+
+120 source checks passed.
+LIMIT: Linux static checks only. No actual C# compile, Windows PowerShell execution, WPF rendering, VHDX/BitLocker operations, Sandboxie, audio or forensic security test.
