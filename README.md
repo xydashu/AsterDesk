@@ -29,13 +29,13 @@ Unlike a traditional virtual machine, AsterDesk runs within your existing Window
 
 ## The Zyren experience
 
-![Zyren desktop](assets/desktop.png)
+![Zyren desktop](assets/desktop.PNG)
 
 | Unlock screen | File explorer |
 | :---: | :---: |
-| ![Unlock](assets/unlock.png) | ![Explorer](assets/explorer.png) |
+| ![Unlock](assets/unlock.PNG) | ![Explorer](assets/explorer.PNG) |
 
-![Zyren settings](assets/settings.png)
+![Zyren settings](assets/settings.PNG)
 
 ## Features
 
